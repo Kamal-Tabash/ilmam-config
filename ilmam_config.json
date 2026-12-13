@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "qwen3_0_6b",
+      "name": "Qwen3 0.6B",
+      "name_ar": "Qwen3 0.6B (خفيف وسريع)",
+      "description": "Fast lightweight model for low-memory devices.",
+      "description_ar": "نموذج خفيف وسريع للأجهزة ذات الذاكرة المحدودة.",
+      "download_url": "https://huggingface.co/litert-community/Qwen3-0.6B/resolve/main/Qwen3-0.6B.litertlm",
+      "size_mb": 550,
+      "min_ram_gb": 4,
+      "recommended": false
+    },
+    {
+      "id": "qwen3_1_7b",
+      "name": "Qwen3 1.7B",
+      "name_ar": "Qwen3 1.7B (متوازن للعربية)",
+      "description": "Balanced model for Arabic book search and summaries.",
+      "description_ar": "نموذج متوازن للبحث والتلخيص في الكتب العربية.",
+      "download_url": "https://huggingface.co/litert-community/Qwen3-1.7B/resolve/main/Qwen3-1.7B_dynamic_wi4b32_afp32.litertlm",
+      "size_mb": 930,
+      "min_ram_gb": 4,
+      "recommended": true
+    },
+    {
+      "id": "gemma_3_1b",
+      "name": "Gemma 3 1B",
+      "name_ar": "Gemma 3 1B (صارم في التلخيص)",
+      "description": "Focused model for strict extraction and summarization.",
+      "description_ar": "نموذج مناسب للتلخيص الدقيق والالتزام بالنص.",
+      "download_url": "https://huggingface.co/litert-community/gemma-3-1b-it/resolve/main/gemma3-1b-it-int4.litertlm",
+      "size_mb": 700,
+      "min_ram_gb": 4,
+      "recommended": false
+    }
+  ]
+}

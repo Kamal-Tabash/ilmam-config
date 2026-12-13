@@ -1,0 +1,35 @@
+# --- مفاتيح التوقيع والملفات الحساسة (مهم جداً لمجلدك) ---
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.cert
+*.crt
+.env
+secrets.json
+config.json
+
+# --- ملفات بايثون المؤقتة والمترجمة ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- البيئات الافتراضية (Virtual Environments) ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- ملفات التوزيع والحزم ---
+build/
+dist/
+*.egg-info/
+
+# --- بيئات التطوير وأنظمة التشغيل ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
